@@ -2,10 +2,8 @@ import licenseText from '../../public/licenses/ZSAL-v1.txt?raw'
 
 export function LicensePage() {
   return (
-    <section className="downloads-page">
-      <a className="back-link" href="#/">
-        <span aria-hidden>←</span> Back to home
-      </a>
+    <section className="downloads-page legal-page">
+      <a className="back-link" href="#/">Back to home</a>
 
       <div className="page-head">
         <span className="badge">Legal</span>
