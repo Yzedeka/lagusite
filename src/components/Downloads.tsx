@@ -1,22 +1,48 @@
-import { AppleIcon, DownloadIcon, LinuxIcon, MusicIcon, WindowsIcon } from '@/icons'
-import { APP, REPO_URL, WINDOWS_DOWNLOAD_URL, type Os } from '@/config'
+import { DownloadIcon, LinuxIcon, MusicIcon, WindowsIcon } from '@/icons'
+import {
+  APP,
+  LINUX_DEB_URL,
+  LINUX_FLATPAK_URL,
+  REPO_URL,
+  WINDOWS_DOWNLOAD_URL,
+  WINDOWS_PORTABLE_URL
+} from '@/config'
 
-const PLATFORMS: {
-  os: Os
+const PACKAGES: {
   name: string
   detail: string
   icon: typeof WindowsIcon
-  href?: string
+  href: string
+  action: string
 }[] = [
   {
-    os: 'windows',
-    name: 'Windows',
-    detail: 'Installer (x64, Windows 10/11)',
+    name: 'Windows Installer',
+    detail: 'NSIS installer for Windows 10/11 (x64)',
     icon: WindowsIcon,
-    href: WINDOWS_DOWNLOAD_URL
+    href: WINDOWS_DOWNLOAD_URL,
+    action: 'Download installer'
   },
-  { os: 'macos', name: 'macOS', detail: 'Apple Silicon & Intel', icon: AppleIcon },
-  { os: 'linux', name: 'Linux', detail: 'AppImage, deb, rpm', icon: LinuxIcon }
+  {
+    name: 'Windows Portable',
+    detail: 'Single portable executable (x64)',
+    icon: WindowsIcon,
+    href: WINDOWS_PORTABLE_URL,
+    action: 'Download portable exe'
+  },
+  {
+    name: 'Linux .deb',
+    detail: 'Debian and Ubuntu package (amd64)',
+    icon: LinuxIcon,
+    href: LINUX_DEB_URL,
+    action: 'Download .deb'
+  },
+  {
+    name: 'Linux Flatpak',
+    detail: 'Single-file Flatpak bundle (x86_64)',
+    icon: LinuxIcon,
+    href: LINUX_FLATPAK_URL,
+    action: 'Download Flatpak'
+  }
 ]
 
 export function DownloadsPage() {
@@ -30,32 +56,25 @@ export function DownloadsPage() {
         <span className="badge">{APP.versionLabel}</span>
         <h1 className="page-title">Download {APP.name}</h1>
         <p className="page-lead">
-          {APP.name} {APP.versionLabel} is available for Windows now. macOS and Linux packages are
-          still on the way.
+          {APP.name} {APP.versionLabel} is available for Windows and Linux. Choose the package
+          that fits your system. macOS builds are still on the way.
         </p>
       </div>
 
-      <div className="platform-grid">
-        {PLATFORMS.map((platform) => {
-          const Icon = platform.icon
+      <div className="platform-grid platform-grid--packages">
+        {PACKAGES.map((pkg) => {
+          const Icon = pkg.icon
           return (
-            <article className="platform-card" key={platform.os}>
+            <article className="platform-card" key={pkg.name}>
               <div className="platform-card__icon">
                 <Icon size={22} />
               </div>
-              <h2 className="platform-card__name">{platform.name}</h2>
-              <p className="platform-card__detail">{platform.detail}</p>
-              {platform.href ? (
-                <a className="btn btn--primary btn--full" href={platform.href} download>
-                  <DownloadIcon size={17} />
-                  Download installer
-                </a>
-              ) : (
-                <button type="button" className="btn btn--ghost btn--full" disabled>
-                  <DownloadIcon size={17} />
-                  Coming soon
-                </button>
-              )}
+              <h2 className="platform-card__name">{pkg.name}</h2>
+              <p className="platform-card__detail">{pkg.detail}</p>
+              <a className="btn btn--primary btn--full" href={pkg.href} download>
+                <DownloadIcon size={17} />
+                {pkg.action}
+              </a>
             </article>
           )
         })}
@@ -66,10 +85,12 @@ export function DownloadsPage() {
           <MusicIcon size={19} />
         </span>
         <div>
-          <strong>Windows r1.0 installer is ready.</strong>
+          <strong>{APP.name} {APP.versionLabel} packages are ready.</strong>
           <p>
-            Signed with the Tauri updater key and built for Windows 10/11 x64. macOS and Linux
-            builds are next; follow the project on{' '}
+            The Windows installer is signed with the Lagu updater key and receives automatic
+            updates. The portable exe runs without installing. The Linux .deb installs with apt
+            or dpkg, and the Flatpak bundle can be installed with{' '}
+            <code>flatpak install --user Lagu*.flatpak</code>. Follow the project on{' '}
             <a href={REPO_URL} target="_blank" rel="noreferrer">
               GitHub
             </a>{' '}

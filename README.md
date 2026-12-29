@@ -18,7 +18,7 @@ Lagu is a desktop player for your own music library. Add folders from your disk 
 
 ## Status
 
-- **r1.0 is in development.** The signed Windows installer is available on the website; macOS and Linux builds are still on the way.
+- **r1.0 is available.** Download the Windows installer or portable exe and the Linux `.deb` or Flatpak bundle from the website; macOS builds are still on the way.
 - Local files only. There is no downloader, no YouTube/yt-dlp, no remote stream URLs and no Discord integration.
 - Works fully offline. Optional online lookups for missing cover art, missing metadata and lyrics can be turned off in Settings.
 
@@ -29,7 +29,7 @@ Lagu is a desktop player for your own music library. Add folders from your disk 
 - **Live search**: the search button grows into a search field with live results for songs, albums, artists and playlists.
 - **Playback**: play/pause, previous/next, seek, volume, shuffle, repeat, crossfade, 8D audio and an editable queue.
 - **Music videos**: MP4, MOV and M4V files are scanned and receive metadata like songs. A video button appears next to Queue when the current track is a video; the video plays in place of the cover on Now Playing, lyrics can be shown underneath it at the same time, and fullscreen fills the screen with the video.
-- **Playlists**: custom covers or a 2x2 mosaic from the first four tracks, plus an optional playlists sidebar.
+- **Playlists and pins**: custom covers or a 2x2 mosaic from the first four tracks, plus an optional left sidebar (V) for playlists and pinned songs, albums and artists with drag-to-reorder.
 - **Lyrics**: synced LRC and word-by-word Enhanced LRC, sidecar and embedded lyrics, `.lrc` import, per-track offsets and optional LRCLIB lookup.
 - **Themes and layout**: Black, Dark, Grey and Light themes, artwork or fixed accent colour, adjustable corner radius, density, font, zoom and performance mode.
 - **Metadata discovery**: a Rust module fills missing artist, album, year, genre and track details from iTunes/Deezer, using song length to reject wrong versions and picking the most popular song when a file only has a title. Fill-only by default, saved as overrides.
@@ -52,7 +52,7 @@ Press `?` inside the app to see your current bindings. Rebinding is available in
 | Show / hide lyrics | `L` |
 | Show / hide queue | `Q` |
 | Toggle library view | `B` |
-| Toggle playlists sidebar | `V` |
+| Toggle pins and playlists sidebar | `V` |
 | Fullscreen | `F` |
 | Go to Now Playing | `0` |
 | Library (Songs) | `1` |
@@ -95,12 +95,14 @@ npm test             # WASM smoke tests
 npm run build:wasm   # rebuild the Rust/WASM core (requires wasm32-unknown-unknown)
 npm run dist         # build native bundles and signed updater artifacts for this platform
 npm run dist:win     # Windows NSIS installer plus .sig
+npm run dist:deb     # Linux .deb package
+npm run dist:flatpak # Linux Flatpak bundle (after a Linux release build)
 npm run dist:linux   # Linux AppImage, deb and rpm
 npm run dist:mac     # macOS app and dmg
 npm run version:set -- 1.0.1  # update every version manifest
 ```
 
-Tauri packaging needs the updater signing key in `TAURI_SIGNING_PRIVATE_KEY` (path or key contents). Pushing app changes to `main` automatically bumps the patch version, builds and signs the Windows installer, and publishes `latest.json` and the installer to the website repository through `.github/workflows/release.yml`. Running clients check for updates at launch and every 30 minutes, download a newer signed build, and restart automatically once it is ready. See [Building & Packaging](docs/building-and-packaging.md) for prerequisites, bundle outputs, secrets and the update manifest format.
+Tauri packaging needs the updater signing key in `TAURI_SIGNING_PRIVATE_KEY` (path or key contents). Pushing app changes to `main` automatically bumps the patch version, builds the signed Windows installer and portable exe, the Linux `.deb` and Flatpak bundle, and publishes `latest.json` and all packages to the website repository through `.github/workflows/release.yml`. Running clients check for updates at launch and every 30 minutes, download a newer signed build, and restart automatically once it is ready; Flatpak builds update through Flatpak. See [Building & Packaging](docs/building-and-packaging.md) for prerequisites, bundle outputs, secrets and the update manifest format.
 
 ## Project structure
 

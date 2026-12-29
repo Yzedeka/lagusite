@@ -1446,3 +1446,18 @@ kbd {
     transition-duration: 0.001ms !important;
   }
 }
+
+.platform-grid--packages {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.platform-card__icon code,
+.downloads-note code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@media (max-width: 720px) {
+  .platform-grid--packages {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,11 +1,15 @@
 {
-  "version": "1.0.1",
-  "notes": "Automate release publishing and auto-install client updates",
-  "pub_date": "2026-12-24T04:59:53.693Z",
+  "version": "1.0.0",
+  "notes": "Add pin sidebar with reordering and multi-platform release packaging [skip ci]",
+  "pub_date": "2026-12-29T17:55:33.669Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVHNQeStmYWZRZnFEd01UY2MxcUNmTVU5Qmt0eitvVFRMOFN1THdJa1RLL3J5cnVsYnhZWjhlY1NYQ3lJQ1Z4czhKOVZtNEFNNjRuWWlweHRMZEhFcW5GcFNpTlVmVHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg4MzkzCWZpbGU6TGFndSBNdXNpYyBQbGF5ZXJfMS4wLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xClE1ZHZkSThWRUdVZWF4UlFoSTBpVm0yQzl1V01BUlhNbWlMZDBNZEtyK2RaSVRiZ05hMnpyUGRWZlVxYTBUSEQvZjB4ZkEzdy9nNGJmRVlpeFZ3V0JBPT0K",
-      "url": "https://raw.githubusercontent.com/JetArndt/lagusite/main/public/downloads/Lagu%20Music%20Player_1.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVHNQeStmYWZRZmkxcWpoRS9GY3JqckR5ZHJwMEwva0l5dnVrb01ualBjTEQ2N0hCaTJzYVF1ZFRJWUNwMjFEWUF6S0xjSGp2V2hqWCtqQjZjVnNUL3RsdU82QUc1SVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY2ODM4CWZpbGU6TGFndSBNdXNpYyBQbGF5ZXJfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCkhRQmtNbFpzR1NLaXp4V1NDeTkwVHVPeEUwWE51eHluYWVpMFVNQXQ4NVkzcFNOZktvam1jNFhOVDBwYjVUNVY2R0piOEZyeEtwUG1jRzcwY2tLRkJnPT0K",
+      "url": "https://raw.githubusercontent.com/JetArndt/lagusite/main/public/downloads/Lagu%20Music%20Player_1.0.0_x64-setup.exe"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVHNQeStmYWZRZm9TbEVUaS9KNzJ1OTJQcTlXM1pRenJId2dHMnl0ZHZIK3dkM1BpY29GUURHM3pMVU9ORnNBWGREY1FtV2UvcTMvZHJDejlUY3BrYmdxMFBhR1pGWFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY2MzkxCWZpbGU6TGFndSBNdXNpYyBQbGF5ZXJfMS4wLjBfYW1kNjQuZGViCXZlcnNpb246MS4wLjAKYTg2djdmenBiQzZvT3hISCtoVnlxelVHeTBsWnVycW1qWCttcktObzJRaVNYdE5ZQmpNQ2w4ZlNCVUtweC83bTJLOVlPZWlBOFQ2OXJKVGpiS2dVQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/JetArndt/lagusite/main/public/downloads/Lagu%20Music%20Player_1.0.0_amd64.deb"
     }
   }
 }

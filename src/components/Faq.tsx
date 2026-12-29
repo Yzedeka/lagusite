@@ -25,7 +25,7 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'Is r1.0 available to download?',
-    a: 'Not yet. Lagu r1.0 is in development and installers are coming soon. Keep an eye on the GitHub repository for updates.'
+    a: 'Yes. Lagu r1.0 is available as a Windows installer or portable exe, and as a Linux .deb package or Flatpak bundle on the downloads page.'
   },
   {
     q: 'Can I set it as my default music player?',
