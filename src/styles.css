@@ -1461,3 +1461,22 @@ kbd {
     grid-template-columns: 1fr;
   }
 }
+
+.license-actions {
+  margin-bottom: 18px;
+}
+
+.license-text {
+  margin: 0;
+  padding: 24px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--dim);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.65;
+}

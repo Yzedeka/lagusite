@@ -38,6 +38,7 @@ export function Footer() {
           <a href={DONATE_URL} target="_blank" rel="noreferrer">
             Donate
           </a>
+          <a href="#/license">License</a>
         </nav>
 
         <div className="footer__base">

@@ -9,6 +9,7 @@ import { Faq } from '@/components/Faq'
 import { Footer } from '@/components/Footer'
 import { Docs } from '@/components/Docs'
 import { DownloadsPage } from '@/components/Downloads'
+import { LicensePage } from '@/components/LicensePage'
 
 export function App() {
   const route = useRoute()
@@ -29,6 +30,7 @@ export function App() {
         )}
         {(route.name === 'download' || route.name === 'linux') && <DownloadsPage />}
         {route.name === 'docs' && <Docs slug={route.param} />}
+        {route.name === 'license' && <LicensePage />}
       </main>
       <Footer />
     </div>

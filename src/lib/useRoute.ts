@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 
 interface Route {
-  name: 'home' | 'download' | 'linux' | 'docs'
+  name: 'home' | 'download' | 'linux' | 'docs' | 'license'
   param?: string
 }
 
@@ -11,6 +11,7 @@ function parse(hash: string): Route {
   if (head === 'download') return { name: 'download' }
   if (head === 'linux') return { name: 'linux' }
   if (head === 'docs') return { name: 'docs', param }
+  if (head === 'license') return { name: 'license' }
   return { name: 'home' }
 }
 
