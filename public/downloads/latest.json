@@ -5,11 +5,11 @@
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVHNQeStmYWZRZmkxcWpoRS9GY3JqckR5ZHJwMEwva0l5dnVrb01ualBjTEQ2N0hCaTJzYVF1ZFRJWUNwMjFEWUF6S0xjSGp2V2hqWCtqQjZjVnNUL3RsdU82QUc1SVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY2ODM4CWZpbGU6TGFndSBNdXNpYyBQbGF5ZXJfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCkhRQmtNbFpzR1NLaXp4V1NDeTkwVHVPeEUwWE51eHluYWVpMFVNQXQ4NVkzcFNOZktvam1jNFhOVDBwYjVUNVY2R0piOEZyeEtwUG1jRzcwY2tLRkJnPT0K",
-      "url": "https://raw.githubusercontent.com/JetArndt/lagusite/main/public/downloads/Lagu%20Music%20Player_1.0.0_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/Yzedeka/lagusite/main/public/downloads/Lagu%20Music%20Player_1.0.0_x64-setup.exe"
     },
     "linux-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVHNQeStmYWZRZm9TbEVUaS9KNzJ1OTJQcTlXM1pRenJId2dHMnl0ZHZIK3dkM1BpY29GUURHM3pMVU9ORnNBWGREY1FtV2UvcTMvZHJDejlUY3BrYmdxMFBhR1pGWFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY2MzkxCWZpbGU6TGFndSBNdXNpYyBQbGF5ZXJfMS4wLjBfYW1kNjQuZGViCXZlcnNpb246MS4wLjAKYTg2djdmenBiQzZvT3hISCtoVnlxelVHeTBsWnVycW1qWCttcktObzJRaVNYdE5ZQmpNQ2w4ZlNCVUtweC83bTJLOVlPZWlBOFQ2OXJKVGpiS2dVQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/JetArndt/lagusite/main/public/downloads/Lagu%20Music%20Player_1.0.0_amd64.deb"
+      "url": "https://raw.githubusercontent.com/Yzedeka/lagusite/main/public/downloads/Lagu%20Music%20Player_1.0.0_amd64.deb"
     }
   }
 }

@@ -1491,3 +1491,13 @@ kbd {
   display: flex;
   justify-content: center;
 }
+
+.legal-page .license-text {
+  text-align: center;
+}
+
+.legal-page .back-link {
+  display: flex;
+  width: fit-content;
+  margin: 0 auto 34px;
+}

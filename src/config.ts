@@ -2,10 +2,10 @@ export * from './releases'
 import type { Os } from './releases'
 
 /** Main source repository. */
-export const REPO_URL = 'https://github.com/JetArndt/lagu'
+export const REPO_URL = 'https://github.com/Yzedeka/lagu'
 
 /** Where Donate / Sponsor buttons point. */
-export const DONATE_URL = 'https://github.com/sponsors/JetArndt'
+export const DONATE_URL = 'https://github.com/sponsors/Yzedeka'
 
 export const OS_LABEL: Record<Os, string> = {
   windows: 'Windows',
